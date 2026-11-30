@@ -187,6 +187,14 @@ language requires an `ordinal_rules_<lang>()` function. For example, the
 `ordinal_rules_english()` function implements grammar rules for English
 ordinal numbers. See `R/i18n.R` for more information.
 
+### Translators
+
+External collaborators who contributed translations are acknowledged in the
+Language FAQ of the live application (under *Who translated Tool 1?*). The
+canonical list lives in `i18n/_collaborators.yml`; the FAQ reads that file
+via `read_collaborators()` and renders it as a table. Attribution is kept in
+one place only so it stays consistent across the three Expostats tools.
+
 ### Working With Translation Files
 
 All files are **required at runtime** and read by `transltr::translator_read()`
@@ -238,6 +246,9 @@ template to follow.
 
 7. Import the `i18n/<lang>.txt` file updated at step (6) back into the source
    code. **Commit it.**
+
+8. Add the translator(s) to `i18n/_collaborators.yml` under the new language
+   code so the Language FAQ can acknowledge their contribution.
 
 You may repeat steps (5) to (7) whenever required. Notably, they **must** be
 repeated whenever the source text is changed (whenever a call to `translate()`

@@ -11,10 +11,10 @@ output.
   and Brazilian Portuguese. Each language has its own dedicated entry in the
   Language dropdown of the Title Bar.
 
-  * Many thanks to [Maximiliano Simaz](https://www.linkedin.com/in/msimaz/)
-    (Spanish), [Kyoung-Mu Lee](https://www.linkedin.com/) (Korean), and
-    [Adelaide Cassia Nardocci](https://www.linkedin.com/) (Brazilian
-    Portuguese) who kindly provided all translations.
+  * Many thanks to the external collaborators who kindly contributed their
+    time, skills, and expertise to provide these translations. The full list
+    of translators is maintained in the Language FAQ of Tool 1 (under *Who
+    translated Tool 1?*).
 
 * A new warning banner is shown in the sidebar when more than 80% of the
   submitted measurements are left-censored. Under such conditions, the
@@ -76,8 +76,9 @@ This is a minor version that packs many internal changes on the backend side.
   since they are still being reviewed, they will be released soon in the
   next version.
 
-  * Many thanks to [Maximiliano Simaz](https://www.linkedin.com/in/msimaz/)
-    who kindly provided all translations.
+  * Many thanks to the external collaborators who provided the Spanish
+    translations. The full list of translators is maintained in the Language
+    FAQ of Tool 1.
 
 * `.Rprofile`, `app.R`, and all scripts stored in `R/` were renamed and/or
   reorganized. The new structure should be easier to comprehend and navigate (hopefully!).
