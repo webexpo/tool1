@@ -2368,3 +2368,22 @@ valores promedio ponderado en el tiempo de 8 horas, esto representa
 aproximadamente un año completo de exposición. El LEO se representa con una
 línea roja de puntos y la estimación puntual del percentil seleccionado con una
 línea azul continua.
+
+:: Translations: 569a384: Source Text
+
+With such a high proportion of censored values, your data contains very
+little information. As a result, the statistical inference relies
+increasingly on the prior assumptions and may not be robust to changes in
+them. Expostats does not currently allow prior customization; until it
+does, we recommend using IHSTAT_Bayes to assess how sensitive your
+conclusions are to different prior choices.
+
+:: Translations: 569a384: Translation
+
+Con una proporción tan alta de valores censurados, sus datos contienen muy
+poca información. Como resultado, la inferencia estadística depende cada
+vez más de los supuestos previos y puede no ser robusta frente a cambios
+en ellos. Expostats no permite actualmente la personalización de los
+supuestos previos; hasta que lo haga, recomendamos utilizar IHSTAT_Bayes
+para evaluar la sensibilidad de sus conclusiones a diferentes elecciones
+de supuestos previos.

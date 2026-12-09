@@ -138,13 +138,11 @@ choices.
 
 :: Translations: 569a384: Translation
 
-# [AI DRAFT - REVIEW]
-Avec une proportion aussi élevée de valeurs censurées, vos données
-contiennent très peu d'information. Par conséquent, l'inférence
-statistique repose de plus en plus sur les hypothèses a priori et
-peut ne pas être robuste face à leurs changements. Expostats ne
-permet pas actuellement la personnalisation des a priori ; en
-attendant, nous recommandons d'utiliser IHSTAT_Bayes pour évaluer
+Avec une proportion aussi élevée de valeurs censurées, vos données contiennent
+très peu d'information. Par conséquent, l'inférence statistique repose de plus
+en plus sur les hypothèses a priori et peut ne pas être robuste face à leurs
+changements. Expostats ne permet pas actuellement la personnalisation des a
+priori ; en attendant, nous recommandons d'utiliser IHSTAT_Bayes pour évaluer
 la sensibilité de vos conclusions à différents choix d'a priori.
 
 :: Translations: df83adb: Source Text
