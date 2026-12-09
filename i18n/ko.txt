@@ -2295,3 +2295,19 @@ selected percentile as a continuous blue line.
 이 그래프는 250개의 측정값이 수집되었다고 가정했을 때의 추정 노출 분포를
 보여줍니다. 노출기준은 빨간색 점선으로, 선택된 백분위수의 점 추정치는 파란색
 실선으로 표시됩니다.
+:: Translations: 2fec824: Source Text
+
+With such a high proportion of censored values (>80%) and so few detected
+values (<3), your data contains very little information. As a result, the
+statistical inference relies increasingly on the prior assumptions and may
+not be robust to changes in them. Expostats does not currently allow prior
+customization; until it does, we recommend using IHSTAT_Bayes to assess how
+sensitive your conclusions are to different prior choices.
+
+:: Translations: 2fec824: Translation
+
+이렇게 검열된 값의 비율이 높고(>80%) 검출된 값이 매우 적은(<3) 경우,
+데이터에 포함된 정보가 매우 적습니다. 그 결과, 통계적 추론은 사전 가정에
+점점 더 의존하게 되며 사전 가정의 변화에 대해 강건하지 않을 수 있습니다.
+Expostats는 현재 사전 분포의 사용자 정의를 지원하지 않습니다. 지원되기
+전까지는, 결론이 다양한 사전 분포 선택에 얼마나 민감한지 평가하기 위해s 사용을 권장합니다.

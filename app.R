@@ -63,9 +63,10 @@ ui <- bslib::page_sidebar(
         shiny::textOutput("panel_title", tags$span)
       ),
       
-      # Warning shown when > 80% of measurements are left-censored.
-      # Rendered server-side; returns NULL and stays invisible when
-      # the threshold is not exceeded. See server logic below.
+      # Warning shown when > 80% of measurements are left-censored AND
+      # there are fewer than 3 detected values. Rendered server-side;
+      # returns NULL and stays invisible when the threshold is not
+      # exceeded. See server logic below.
       shiny::uiOutput(
         outputId  = "censoring_warning",
         container = tags$div,
@@ -272,13 +273,14 @@ server <- function(input, output, session) {
   }) |>
     shiny::bindCache(mode(), lang())
   
-  # Reactive: TRUE when more than 80% of measurements are left-censored.
-  # The Bayesian model cannot characterise the underlying distribution
-  # from the measurements themselves above this threshold; the posterior
-  # becomes prior-dominated. See docs/memos for full rationale.
+  # Reactive: TRUE when more than 80% of measurements are left-censored
+  # AND there are fewer than 3 detected values. The Bayesian model cannot
+  # characterise the underlying distribution from the measurements
+  # themselves in that regime; the posterior becomes prior-dominated.
+  # See docs/memos for full rationale.
   # Uses isTRUE() to safely handle NaN from a zero-length input.
   censoring_warning_needed <- shiny::reactive({
-    isTRUE(mean(data_sample()$leftcensored) > 0.80)
+    isTRUE(mean(data_sample()$leftcensored) > 0.80) & isTRUE(sum(data_sample()$notcensored) < 3)
   })
   
   # Non-blocking banner rendered in the card header. Returns NULL (no
@@ -302,13 +304,14 @@ server <- function(input, output, session) {
         )
       ),
       translate(lang = lang(), "
-                With such a high proportion of censored values, your data
-                contains very little information. As a result, the statistical
-                inference relies increasingly on the prior assumptions and may
-                not be robust to changes in them. Expostats does not currently
-                allow prior customization; until it does, we recommend using
-                IHSTAT_Bayes to assess how sensitive your conclusions are to
-                different prior choices.
+                With such a high proportion of censored values (>80%) and so
+                few detected values (<3), your data contains very little
+                information. As a result, the statistical inference relies
+                increasingly on the prior assumptions and may not be robust to
+                changes in them. Expostats does not currently allow prior
+                customization; until it does, we recommend using IHSTAT_Bayes
+                to assess how sensitive your conclusions are to different prior
+                choices.
             ")
     )
   }) |>

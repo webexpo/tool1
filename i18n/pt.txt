@@ -2379,3 +2379,21 @@ média ponderada no tempo de 8 horas (TWA 8-horas), isso representa
 aproximadamente um ano inteiro de exposição. O LEO é mostrado como uma linha
 vermelha tracejada e a estimativa pontual do percentil selecionado como uma
 linha azul contínua.
+:: Translations: 2fec824: Source Text
+
+With such a high proportion of censored values (>80%) and so few detected
+values (<3), your data contains very little information. As a result, the
+statistical inference relies increasingly on the prior assumptions and may
+not be robust to changes in them. Expostats does not currently allow prior
+customization; until it does, we recommend using IHSTAT_Bayes to assess how
+sensitive your conclusions are to different prior choices.
+
+:: Translations: 2fec824: Translation
+
+Com uma proporção tão alta de valores censurados (>80%) e tão poucos
+valores detectados (<3), seus dados contêm muito pouca informação. Como
+resultado, a inferência estatística depende cada vez mais das suposições
+a priori e pode não ser robusta a mudanças nelas. O Expostats atualmente
+não permite a personalização de prioris; até que permita, recomendamos
+usar o IHSTAT_Bayes para avaliar quão sensíveis são suas conclusões a
+diferentes escolhas de prioris.

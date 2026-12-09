@@ -194,24 +194,6 @@ Texts:
         Path: ./R/ui-panel-percentiles.R
         Ranges: Ln 405, Col 25 @ Ln 408, Col 26
   - !<Text>
-    Identifier: 569a384
-    Algorithm: sha1
-    Hash: 569a384dd7fa1a7afb95e702f482309dd92b0bca
-    Source Language: en
-    Source Text: |-
-      With such a high proportion of censored values, your data contains very
-      little information. As a result, the statistical inference relies
-      increasingly on the prior assumptions and may not be robust to changes in
-      them. Expostats does not currently allow prior customization; until it
-      does, we recommend using IHSTAT_Bayes to assess how sensitive your
-      conclusions are to different prior choices.
-    Translations: ~
-    Locations:
-      - !<Location>
-        Identifier: 569a384:l1
-        Path: ./app.R
-        Ranges: Ln 304, Col 7 @ Ln 312, Col 14
-  - !<Text>
     Identifier: df83adb
     Algorithm: sha1
     Hash: df83adbedc11a908d720b8f2d8d7505312840f2d
@@ -943,6 +925,24 @@ Texts:
         Path: ./R/ui-modal-faq.R
         Ranges: Ln 834, Col 15 @ Ln 834, Col 79
   - !<Text>
+    Identifier: 2fec824
+    Algorithm: sha1
+    Hash: 2fec824e8441e8bec0fb641bcd301e02b60d1af7
+    Source Language: en
+    Source Text: |-
+      With such a high proportion of censored values (>80%) and so few detected
+      values (<3), your data contains very little information. As a result, the
+      statistical inference relies increasingly on the prior assumptions and
+      may not be robust to changes in them. Expostats does not currently allow
+      prior customization; until it does, we recommend using IHSTAT_Bayes to
+      assess how sensitive your conclusions are to different prior choices.
+    Translations: ~
+    Locations:
+      - !<Location>
+        Identifier: 2fec824:l1
+        Path: ./app.R
+        Ranges: Ln 306, Col 7 @ Ln 315, Col 14
+  - !<Text>
     Identifier: 8c8796c
     Algorithm: sha1
     Hash: 8c8796c76ee2527223d87cc9900ca3dc69f0329b
@@ -1064,7 +1064,7 @@ Texts:
       - !<Location>
         Identifier: 511580d:l1
         Path: ./app.R
-        Ranges: Ln 251, Col 5 @ Ln 251, Col 53
+        Ranges: Ln 252, Col 5 @ Ln 252, Col 53
       - !<Location>
         Identifier: 511580d:l2
         Path: ./R/ui-panel-express-mode.R
@@ -2589,7 +2589,7 @@ Texts:
       - !<Location>
         Identifier: 5f29b65:l1
         Path: ./app.R
-        Ranges: Ln 270, Col 23 @ Ln 270, Col 62
+        Ranges: Ln 271, Col 23 @ Ln 271, Col 62
       - !<Location>
         Identifier: 5f29b65:l2
         Path: ./R/ui-title.R
@@ -2832,7 +2832,7 @@ Texts:
       - !<Location>
         Identifier: 4af6872:l1
         Path: ./app.R
-        Ranges: Ln 269, Col 23 @ Ln 269, Col 63
+        Ranges: Ln 270, Col 23 @ Ln 270, Col 63
       - !<Location>
         Identifier: 4af6872:l2
         Path: ./R/ui-title.R
